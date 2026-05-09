@@ -1,0 +1,33 @@
+# === Data files ===
+# Don't track raw data, pickled DataFrames, or generated outputs
+data/
+*.pickle
+*.pkl
+
+# === Secrets ===
+# NOAA tokens and any credentials should never be committed
+token.txt
+*.token
+.env
+config.py
+secrets.json
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# === macOS ===
+.DS_Store
+
+# === IDE / Editors ===
+.vscode/
+.idea/
+*.swp
